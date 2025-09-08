@@ -1,0 +1,20 @@
+body {
+    background-color: #eee;
+}
+
+h1 {
+    color: #f70;
+}
+
+p {
+    color: #eee;
+}
+
+li {
+    list-style: none;
+}
+
+button {
+    text-transform: uppercase;
+}
+
